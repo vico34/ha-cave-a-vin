@@ -10,11 +10,13 @@ import voluptuous as vol
 from homeassistant.components import frontend, panel_custom
 from homeassistant.components import websocket_api as ws
 from homeassistant.components.http import StaticPathConfig
+from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.storage import Store
 from homeassistant.util.dt import utcnow
 
 DOMAIN = "cave_vin_locale"
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 VERSION = "0.1.1"
 BARCODE = vol.Match(r"^(?:[0-9]{8}|[0-9]{12,14})$")
 QUANTITY = vol.All(int, vol.Range(min=1, max=10000))
