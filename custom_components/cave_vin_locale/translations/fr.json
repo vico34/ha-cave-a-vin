@@ -1,0 +1,17 @@
+{
+  "title": "Cave à vin",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer la cave à vin",
+        "description": "Sélectionne des entités existantes. Le stock fonctionne aussi sans matériel.",
+        "data": {"temperature": "Capteur de température", "humidity": "Capteur d’humidité", "light": "Éclairage ou interrupteur"}
+      },
+      "reconfigure": {
+        "title": "Modifier les entités de la cave",
+        "data": {"temperature": "Capteur de température", "humidity": "Capteur d’humidité", "light": "Éclairage ou interrupteur"}
+      }
+    },
+    "abort": {"already_configured": "Une cave est déjà configurée.", "reconfigure_successful": "Entités mises à jour."}
+  }
+}
