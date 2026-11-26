@@ -15,7 +15,7 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util.dt import utcnow
 
 DOMAIN = "cave_vin_locale"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 BARCODE = vol.Match(r"^(?:[0-9]{8}|[0-9]{12,14})$")
 QUANTITY = vol.All(int, vol.Range(min=1, max=10000))
 TEXT = vol.All(str, str.strip, vol.Length(max=200))
