@@ -1,15 +1,15 @@
 {
   "domain": "cave_vin_locale",
   "name": "Cave à vin",
-  "version": "0.1.1",
-  "documentation": "https://github.com/vico34/ha-cave-a-vin",
-  "issue_tracker": "https://github.com/vico34/ha-cave-a-vin/issues",
+  "categories": ["productivity_information.shopping_groceries"],
+  "codeowners": ["@vico34"],
   "config_flow": true,
   "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/vico34/ha-cave-a-vin",
   "integration_type": "service",
-  "categories": ["productivity_information.shopping_groceries"],
   "iot_class": "local_push",
-  "single_config_entry": true,
+  "issue_tracker": "https://github.com/vico34/ha-cave-a-vin/issues",
   "requirements": [],
-  "codeowners": ["@vico34"]
+  "single_config_entry": true,
+  "version": "0.1.1"
 }
